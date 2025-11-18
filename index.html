@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Szadkowski Ventures GmbH</title>
+<style>
+* { box-sizing: border-box; }
+html,body { height: 100%; margin: 0; }
+
+body {
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+padding: 2rem;
+font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+background: linear-gradient(135deg, #eac4d5 0%, #ffafcc 100%);
+color: red;
+}
+
+.big-text {
+font-size: clamp(2.25rem, 10vw, 5rem);
+line-height: 1;
+font-weight: 700;
+letter-spacing: -0.02em;
+margin: 0;
+text-shadow: 0 6px 24px rgba(255,255,255,0.6);
+}
+
+.sub {
+margin-top: 0.5rem;
+font-size: clamp(1rem, 2.4vw, 2.50rem);
+opacity: 0.85;
+font-weight: 500;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+.big-text { transform: translateY(0); transition: transform 600ms cubic-bezier(.2,.8,.2,1); }
+body:hover .big-text { transform: translateY(-6px); }
+}
+
+@media (max-width: 420px) {
+.big-text { word-break: break-word; }
+}
+</style>
+</head>
+<body>
+<main role="main" aria-label="Big centered text example">
+<h1 class="big-text">Szadkowski Ventures GmbH</h1>
+<p class="sub">Your Friendly Neighborhood Venture Capitalist.</p>
+</main>
+</body>
+</html>
